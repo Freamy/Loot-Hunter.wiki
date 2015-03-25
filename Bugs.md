@@ -1,5 +1,5 @@
 Known bugs:
-* w13
+* Since snapshot w13
  * Floating texts blocks each other.
  * Item information texts don't dissapear.
  * Enemies don't follow you after a blocking monster died.
