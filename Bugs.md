@@ -1,2 +1,5 @@
 Known bugs:
-https://github.com/Freamy/Loot-Hunter/wiki/Bugs/_edit#
+* Floating texts blocks each other.
+* Item information texts don't dissapear.
+* Enemies don't follow you after a blocking monster died.
+* You pick up multiple items at the same time if they are dropped at same block.
